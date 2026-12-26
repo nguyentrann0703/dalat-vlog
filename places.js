@@ -1073,17 +1073,25 @@ Object.assign(placeInfo, {
     ]
   },
   "Bánh ướt lòng gà Long": {
-    "mapName": "Bánh ướt lòng gà Long Chuyên",
+    "mapName": "Bánh ướt lòng gà LONG CHUYÊN",
     "id": "ChIJ-dzQdtcScTERxpEUfFEbefY",
-    "address": "Hẻm 202 Phan Đình Phùng, Đà Lạt",
+    "address": "Hẻm 202 Phan Đình Phùng, Xuân Hương - Đà Lạt, Lâm Đồng",
     "rating": 4,
     "reviews": 4245,
-    "hours": "06:30–20:00 (hồ sơ địa điểm)",
+    "hours": "06:30–20:00 (Google Maps xác nhận đóng cửa 20:00)",
     "type": "Ăn uống",
     "price": "40k phần thường; 50k phần đặc biệt (tham khảo)",
     "priceSource": "https://dalatdiary.com/vn/banh-uot-long-ga-da-lat/",
-    "source": "https://lamdongreview.com/topAZ/quan-banh-uot-long-ga-da-lat",
-    "routeNote": "Chưa đối chiếu tọa độ quán; không ước tính khoảng cách."
+    "source": "https://maps.app.goo.gl/JvjaHAwgpQ2pVDEi8",
+    "coords": [
+      11.9485273,
+      108.4363839
+    ],
+    "coordinateSource": "https://www.google.com/maps/place/B%C3%A1nh+%C6%B0%E1%BB%9Bt+l%C3%B2ng+g%C3%A0+LONG+CHUY%C3%8AN/@11.9485325,108.433809,17z/data=!4m6!3m5!1s0x317112d776d0dcf9:0xf6791b517c1491c6!8m2!3d11.9485273!4d108.4363839!16s%2Fg%2F12mj83x66",
+    "route": [
+      1.0,
+      3
+    ]
   },
   "Bánh su kem Cô Nga": {
     "mapName": "Bánh su Bà Nga",
@@ -1161,6 +1169,10 @@ Object.assign(marketRoutes, {
   ],
   "Hồng Trà Hòa Bình": [
     1.1,
+    4
+  ],
+  "Bánh ướt lòng gà Long": [
+    2.4,
     4
   ]
 });
