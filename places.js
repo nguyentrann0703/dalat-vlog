@@ -1472,3 +1472,246 @@ Object.assign(marketRoutes,{
  "Bánh tráng nướng Cô Hạnh":[1.1,4],
  "Tháp VinaPhone Đà Lạt":[1.0,3]
 });
+
+// Vlog 23–25 (Đợt 2) · hồ sơ đối chiếu ngày 26/12/2026.
+Object.assign(placeInfo,{
+ "Lặng Coffee":{
+  id:"ChIJuZ0gdE8TcTER8Z78m_EY64Q",mapName:"Lặng Coffee",
+  address:"157E Đường Thánh Mẫu, Lâm Viên - Đà Lạt, Lâm Đồng",
+  rating:4.9,reviews:147,hours:"T3–CN 07:00–17:00; T2 đóng cửa",
+  type:"Cà phê · view thung lũng",
+  source:"https://langthangdalat.com/dia-diem/lang-coffee/",
+  coords:[11.9747926,108.4391809],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9747926,108.4391809&query_place_id=ChIJuZ0gdE8TcTER8Z78m_EY64Q",
+  route:[3.7,5],
+  note:"Điểm 4,9/5 (147 đánh giá Google) tổng hợp qua Lang Thang Đà Lạt ngày 26/12/2026. Lối vào nhỏ dưới dốc, chú ý quan sát số nhà 157E."
+ },
+ "Bảo tàng Sinh học Tây Nguyên":{
+  mapName:"Viện Nghiên cứu Khoa học Tây Nguyên",
+  address:"116 Xô Viết Nghệ Tĩnh, Lang Biang - Đà Lạt, Lâm Đồng",
+  hours:"T2–T6 07:30–11:30, 13:30–17:00; T7–CN đóng cửa",
+  type:"Bảo tàng · kiến trúc Pháp cổ",
+  price:"Khoảng 20–30k/người lớn; 10k/trẻ em (tham khảo)",
+  source:"https://www.google.com/maps/place/Vi%E1%BB%87n+Nghi%C3%AAn+c%E1%BB%A9u+Khoa+h%E1%BB%8Dc+T%C3%A2y+Nguy%C3%AAn/@11.9713077,108.4216766,17z/",
+  coords:[11.9713077,108.4216766],
+  coordinateSource:"https://www.google.com/maps/dir/?api=1&destination=11.9713077,108.4216766",
+  route:[4.8,8],
+  note:"Google Maps (Viện Nghiên cứu Khoa học Tây Nguyên) hiển thị 4,3/5 sao ngày 26/12/2026 (chưa hiển thị số lượt đánh giá công khai). Nghỉ Thứ Bảy và Chủ Nhật theo lịch hành chính."
+ },
+ "Kem Bơ Thanh Thảo":{
+  mapName:"Kem bơ Thanh Thảo",
+  address:"76 Nguyễn Văn Trỗi, Xuân Hương - Đà Lạt, Lâm Đồng",
+  hours:"08:00–22:30 hằng ngày",
+  type:"Ăn vặt · kem bơ",
+  price:"Khoảng 20–40k/ly (tham khảo)",
+  source:"https://www.google.com/maps/search/?api=1&query=Kem+Bo+Thanh+Thao+76+Nguyen+Van+Troi+Da+Lat",
+  coords:[11.9473301,108.4370843],
+  coordinateSource:"https://www.google.com/maps/dir/?api=1&destination=11.9473301,108.4370843",
+  route:[2.7,5],
+  note:"Google Maps hiển thị 4,0/5 sao ngày 26/12/2026 (chưa hiển thị số lượt đánh giá công khai). Quán kem bơ lâu đời trên phố Nguyễn Văn Trỗi, chiều tối thường đông."
+ },
+ "Tiệm cà phê Vùng Ngoại Ô":{
+  id:"ChIJSdskMAATcTERjocxJXLeAf4",mapName:"Tiệm cà phê Vùng Ngoại Ô",
+  address:"Đường Đình Đa Quý, Xuân Trường - Đà Lạt, Lâm Đồng",
+  rating:4.9,reviews:1747,hours:"05:00–19:00 (tham khảo)",
+  type:"Cà phê · săn mây & hoàng hôn",
+  price:"Khoảng 45–90k/món (tham khảo)",
+  source:"https://langthangdalat.com/dia-diem/tiem-ca-phe-vung-ngoai-o/",
+  coords:[11.9299258,108.5121744],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9299258,108.5121744&query_place_id=ChIJSdskMAATcTERjocxJXLeAf4",
+  route:[12.9,15],
+  routeNote:"Đường vào khu Đa Quý có đoạn nhỏ và dốc, hạn chế chỗ đậu ô tô lớn.",
+  note:"Điểm 4,9/5 (1.747 đánh giá Google) tổng hợp qua Lang Thang Đà Lạt ngày 26/12/2026."
+ },
+ "Lạc Coffee":{
+  id:"ChIJq_7XagoTcTERCdT48W-YIek",mapName:"Lạc Coffee - Lạc ở Đà Lạt",
+  address:"118 Hùng Vương, Xuân Trường - Đà Lạt, Lâm Đồng",
+  rating:4.7,reviews:314,hours:"07:00–22:00 hằng ngày",
+  type:"Cà phê · view thung lũng & hoàng hôn",
+  source:"https://langthangdalat.com/dia-diem/lac-coffee-lac-o-da-lat/",
+  coords:[11.9371288,108.4834935],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9371288,108.4834935&query_place_id=ChIJq_7XagoTcTERCdT48W-YIek",
+  route:[7.2,9],
+  note:"Điểm 4,7/5 (314 đánh giá Google) tổng hợp qua Lang Thang Đà Lạt ngày 26/12/2026. Quán 2 tầng rộng rãi, nhiều ghế lười hợp ngồi làm việc hoặc ngắm hoàng hôn."
+ },
+ "Friends Đà Lạt Cafe":{
+  id:"ChIJs5lNbDUTcTERCHXRqifClvE",mapName:"Friends Đà Lạt Cafe",
+  address:"10 Phan Bội Châu / Tầng 3 Chợ mới Đà Lạt, Xuân Hương - Đà Lạt",
+  rating:4.3,reviews:10,hours:"Chưa xác minh giờ mở cửa cố định",
+  type:"Cà phê · view Chợ Đà Lạt",
+  price:"Khoảng 45–65k/món (tham khảo)",
+  source:"https://langthangdalat.com/dia-diem/friends-da-lat-cafe/",
+  coords:[11.9437152,108.4379977],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9437152,108.4379977&query_place_id=ChIJs5lNbDUTcTERCHXRqifClvE",
+  route:[2.7,5],
+  note:"Điểm 4,3/5 (10 đánh giá Google) tổng hợp qua Lang Thang Đà Lạt ngày 26/12/2026. Nằm trong ki ốt tầng trên khu Chợ mới Đà Lạt, cửa sổ nhìn thẳng xuống chợ."
+ },
+ "The Roof by Banla Dalat":{
+  id:"ChIJ97uguUwTcTERMmjqesrhPyk",mapName:"The Roof by Banla Dalat",
+  address:"47 Nguyễn Đình Chiểu (tầng thượng Banla Boutique Hotel), Lâm Viên - Đà Lạt",
+  rating:4.8,reviews:575,hours:"08:00–00:00 (cà phê đến 16:00, sau đó cocktail)",
+  type:"Cà phê & cocktail bar · tầng thượng",
+  source:"https://langthangdalat.com/dia-diem/the-roof-by-banla-dalat/",
+  coords:[11.9507217,108.461534],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9507217,108.461534&query_place_id=ChIJ97uguUwTcTERMmjqesrhPyk",
+  route:[3.6,5],
+  note:"Điểm 4,8/5 (575 đánh giá Google) tổng hợp qua Lang Thang Đà Lạt ngày 26/12/2026. Nằm trên tầng áp mái Banla Boutique Hotel (47/2 Nguyễn Đình Chiểu trên thẻ vlog)."
+ },
+ "La Fin Café":{
+  id:"ChIJtaZa86QTcTERw3maIdq0dp4",mapName:"La Fin cafe",
+  address:"41A Ba Tháng Hai, Xuân Hương - Đà Lạt, Lâm Đồng",
+  rating:4.8,reviews:190,hours:"08:00–22:00 (tham khảo; vlog ghé 8:00 chưa mở)",
+  type:"Cà phê · retro & đĩa than",
+  source:"https://langthangdalat.com/dia-diem/la-fin-cafe/",
+  coords:[11.9423629,108.4346009],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9423629,108.4346009&query_place_id=ChIJtaZa86QTcTERw3maIdq0dp4",
+  route:[2.6,5],
+  note:"Điểm 4,8/5 (190 đánh giá Google) tổng hợp qua Lang Thang Đà Lạt ngày 26/12/2026. Quán nằm trong hẻm nhỏ; nên kiểm tra giờ mở cửa buổi sáng sớm."
+ },
+ "Cafeink.dalat":{
+  mapName:"Cafeink.dalat",
+  address:"51 Đường Thủ Khoa Huân, Xuân Hương - Đà Lạt, Lâm Đồng",
+  hours:"Chưa xác minh giờ mở cửa cố định",
+  type:"Cà phê · quán nhỏ có mèo",
+  source:"https://www.google.com/maps/search/?api=1&query=Cafeink.dalat+51+Thu+Khoa+Huan+Da+Lat",
+  coords:[11.9405243,108.4328343],
+  coordinateSource:"https://www.google.com/maps/dir/?api=1&destination=11.9405243,108.4328343",
+  route:[3.1,6],
+  note:"Trên mặt bàn và thẻ vlog ghi Cafe.ink Đà Lạt; hồ sơ Google Maps ghi Cafeink.dalat (5,0/5 sao ngày 26/12/2026, chưa hiển thị số lượt đánh giá công khai). Quán nhỏ ấm cúng, có mèo."
+ },
+ "Sân bay Liên Khương":{
+  mapName:"Cảng Hàng Không Quốc Tế Liên Khương",
+  address:"Quốc lộ 20, Thị trấn Liên Nghĩa, Đức Trọng, Lâm Đồng",
+  hours:"Hoạt động theo lịch bay",
+  type:"Sân bay · di chuyển",
+  price:"Xe buýt sân bay ~40–50k; taxi ~250–350k/chuyến (tham khảo)",
+  source:"https://www.google.com/maps/place/C%E1%BA%A3ng+H%C3%A0ng+Kh%C3%B4ng+Qu%E1%BB%91c+T%E1%BA%BF+Li%C3%AAn+Kh%C6%B0%C6%A1ng/@11.7487045,108.3682937,16z/",
+  coords:[11.7487045,108.3682937],
+  coordinateSource:"https://www.google.com/maps/dir/?api=1&destination=11.7487045,108.3682937",
+  route:[35.5,32],
+  routeNote:"Ước tính OSRM không gồm giao thông; thực tế qua cao tốc và đèo Prenn/Mimosa thường khoảng 40–50 phút.",
+  note:"Google Maps hiển thị 4,2/5 sao ngày 26/12/2026 (chưa hiển thị số lượt đánh giá công khai)."
+ },
+ "Én Nè Cottage":{
+  mapName:"én.nè cottage",
+  address:"Hẻm 38 Khe Sanh, Xuân Hương - Đà Lạt, Lâm Đồng",
+  hours:"Check-in 14:00 (theo vlog)",
+  type:"Lưu trú · nhà gỗ phong cách Nhật",
+  source:"https://www.google.com/maps/place/%C3%A9n.n%C3%A8+cottage/@11.9314397,108.4616943,17z/",
+  coords:[11.9314397,108.4616943],
+  coordinateSource:"https://www.google.com/maps/dir/?api=1&destination=11.9314397,108.4616943",
+  route:[6.6,9],
+  routeNote:"Quán/homestay nằm trong hẻm dốc đường Khe Sanh; nên hỏi đường xe ô tô trước.",
+  note:"Google Maps (én.nè cottage) hiển thị 4,6/5 sao ngày 26/12/2026 (chưa hiển thị số lượt đánh giá công khai). Phân biệt với cơ sở Én Nè Bed & Breakfast ở Lê Hồng Phong."
+ },
+ "Khu Vườn Mùa Hè":{
+  id:"ChIJ5QlCZ6MTcTERODxqPibUdc0",mapName:"Khu Vườn Mùa Hè",
+  address:"27 Hẻm 1 Đường Đặng Thái Thân, Xuân Hương - Đà Lạt, Lâm Đồng",
+  rating:4.6,reviews:842,hours:"08:00–19:00 hằng ngày",
+  type:"Cà phê · vườn cây & hoa",
+  price:"Khoảng 45–79k/món (tham khảo)",
+  source:"https://langthangdalat.com/dia-diem/khu-vuon-mua-he/",
+  coords:[11.9317664,108.4527627],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9317664,108.4527627&query_place_id=ChIJ5QlCZ6MTcTERODxqPibUdc0",
+  route:[4.9,8],
+  routeNote:"Cuối hẻm Đặng Thái Thân rất dốc; cẩn thận tay lái xe máy hoặc đi bộ xuống đoạn cuối.",
+  note:"Điểm 4,6/5 (842 đánh giá Google) tổng hợp qua Lang Thang Đà Lạt ngày 26/12/2026."
+ },
+ "Betonabe":{
+  mapName:"BetoNabe",
+  address:"40 Đoàn Thị Điểm (mặt sau bờ kè), Xuân Hương - Đà Lạt, Lâm Đồng",
+  hours:"10:00–14:00, 16:00–22:00 hằng ngày",
+  type:"Nhà hàng · lẩu Nhật 4 mùa",
+  source:"https://www.google.com/maps/place/BetoNabe/@11.9390736,108.4332157,17z/",
+  coords:[11.9390736,108.4332157],
+  coordinateSource:"https://www.google.com/maps/dir/?api=1&destination=11.9390736,108.4332157",
+  route:[2.3,4],
+  note:"Google Maps hiển thị 4,7/5 sao ngày 26/12/2026 (chưa hiển thị số lượt đánh giá công khai). Lưu ý: vlog tháng 6/2023 quay tại địa chỉ cũ 11/3 Trần Phú; quán đã chuyển sang 40 Đoàn Thị Điểm."
+ },
+ "Chika Farm (đã đóng cửa)":{
+  mapName:"Chika Farm",
+  address:"Thôn Đa Quý, xã Xuân Thọ, Đà Lạt (địa chỉ cũ)",
+  hours:"Đã ngừng hoạt động từ 03/01/2024",
+  type:"Nông trại · đã đóng cửa",
+  ambiguous:true,
+  source:"https://afamily.vn/",
+  note:"Vẫn giữ vì là điểm đã ghé tại thời điểm quay vlog (tháng 6/2023). Chika Farm đã chính thức đóng cửa đón khách từ 03/01/2024; không đề xuất đi trong chuyến hiện tại."
+ },
+ "Cây Cam Ngọt":{
+  id:"ChIJe4V0x-ATcTERHbSqtwLpzQA",mapName:"Cây Cam Ngọt",
+  address:"Hẻm 57 Khe Sanh (vlog 2023 ghi Hẻm 50 Khe Sanh), Xuân Hương - Đà Lạt",
+  rating:4.8,reviews:319,hours:"07:30–18:00 (tham khảo; nên xem lịch nghỉ trên Fanpage)",
+  type:"Cà phê · nhà gỗ & vườn hoa",
+  price:"Khoảng 40–65k/món (tham khảo)",
+  source:"https://langthangdalat.com/dia-diem/cay-cam-ngot/",
+  coords:[11.9274805,108.4618828],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9274805,108.4618828&query_place_id=ChIJe4V0x-ATcTERHbSqtwLpzQA",
+  route:[6.9,9],
+  routeNote:"Đường vào hẻm Khe Sanh có dốc khá gắt; xe máy đi số thấp hoặc gửi phía trên.",
+  note:"Điểm 4,8/5 (319 đánh giá Google) tổng hợp qua Lang Thang Đà Lạt ngày 26/12/2026."
+ },
+ "Bếp Khói Nhà LeO (đã đóng cửa)":{
+  mapName:"Bếp Khói Nhà LeO",
+  address:"2/2 (số 30) Quang Trung, Lâm Viên - Đà Lạt (địa chỉ cũ)",
+  hours:"Đã đóng cửa vĩnh viễn (Google Maps)",
+  type:"Cơm nhà · đã đóng cửa",
+  ambiguous:true,
+  source:"https://www.google.com/maps/place/B%E1%BA%BFp+Kh%C3%B3i+Nh%C3%A0+LeO/@11.9446524,108.4570065,17z/",
+  note:"Vẫn giữ vì là điểm đã ghé tại thời điểm quay vlog (tháng 6/2023). Google Maps xác nhận đã đóng cửa vĩnh viễn (4,6/5 sao trước khi đóng); không đề xuất đi trong chuyến hiện tại và tránh nhầm với Bếp Khói – Sườn Cay Khổng Lồ (42 Phan Chu Trinh)."
+ },
+ "Bánh mì xíu mại Ri 79 (Thông Thiên Học)":{
+  id:"ChIJT-m9eNcScTERYE8yGrRGPdc",mapName:"Bánh Mì Xíu Mại Ri 79 (Đối diện cây xăng Tỉnh Đội)",
+  address:"1–2 Đường Thông Thiên Học (đối diện cây xăng Tỉnh Đội), Xuân Hương - Đà Lạt",
+  rating:4.6,reviews:1984,hours:"06:00–19:00 (hoặc đến khi hết hàng)",
+  type:"Ăn sáng · bánh mì xíu mại",
+  price:"Khoảng 30–50k/phần (tham khảo)",
+  source:"https://langthangdalat.com/dia-diem/banh-mi-xiu-mai-ri-79-doi-dien-cay-xang-tinh-doi/",
+  coords:[11.9518998,108.4390384],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9518998,108.4390384&query_place_id=ChIJT-m9eNcScTERYE8yGrRGPdc",
+  route:[0.6,1],
+  note:"Điểm 4,6/5 (1.984 đánh giá Google) tổng hợp qua Lang Thang Đà Lạt ngày 26/12/2026. Đúng cơ sở Thông Thiên Học hiển thị trên bảng hiệu trong vlog 25 (rất gần Lac House); tách riêng khỏi mục Bánh mì xíu mại 79 chưa rõ cơ sở ở vlog 6."
+ },
+ "Đồi Cỏ Hồng (Đồi Cô Dâu)":{
+  id:"ChIJgRnIjZtycTERGEICDOZETo0",mapName:"Đồi Cỏ Hồng Đà Lạt",
+  address:"Khu vực ĐT722, gần KDL Thung Lũng Vàng, Lang Biang - Đà Lạt",
+  hours:"Không gian tự nhiên ngoài trời · đẹp nhất 05:30–07:00 tháng 11–12",
+  type:"Đồi cỏ · bình minh & thiên nhiên",
+  price:"Miễn phí khu đồi tự nhiên (gửi xe tự phát ~5–10k)",
+  source:"https://langthangdalat.com/dia-diem/doi-co-hong-da-lat/",
+  coords:[11.9977266,108.393338],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9977266,108.393338&query_place_id=ChIJgRnIjZtycTERGEICDOZETo0",
+  route:[11.7,20],
+  routeNote:"Đoạn rẽ vào đồi có lối đất đá gập ghềnh; cần cẩn thận tay lái, mùa cỏ hồng rộ khoảng giữa tháng 11 đến giữa tháng 12."
+ },
+ "Bánh ướt lòng gà Hằng":{
+  mapName:"BÁNH ƯỚT LÒNG GÀ HẰNG",
+  address:"39 Đồng Tâm, Xuân Hương - Đà Lạt, Lâm Đồng",
+  hours:"07:00–15:30 hằng ngày",
+  type:"Ăn uống · bánh ướt lòng gà",
+  price:"Khoảng 35–55k/phần (tham khảo)",
+  source:"https://www.google.com/maps/place/B%C3%81NH+%C6%AF%E1%BB%9AT+L%C3%92NG+G%C3%80+H%E1%BA%B0NG/@11.9379844,108.4256965,17z/",
+  coords:[11.9379844,108.4256965],
+  coordinateSource:"https://www.google.com/maps/dir/?api=1&destination=11.9379844,108.4256965",
+  route:[2.9,5],
+  note:"Google Maps hiển thị 4,1/5 sao ngày 26/12/2026 (chưa hiển thị số lượt đánh giá công khai). Đúng cơ sở 39 Đồng Tâm hiển thị trên bảng hiệu trong vlog 25."
+ }
+});
+Object.assign(marketRoutes,{
+ "Lặng Coffee":[5.0,6],
+ "Bảo tàng Sinh học Tây Nguyên":[7.0,10],
+ "Kem Bơ Thanh Thảo":[2.2,4],
+ "Tiệm cà phê Vùng Ngoại Ô":[12.9,14],
+ "Lạc Coffee":[7.2,8],
+ "Friends Đà Lạt Cafe":{text:"Ngay khu Chợ Đà Lạt · đi bộ"},
+ "The Roof by Banla Dalat":[4.0,5],
+ "La Fin Café":[1.0,3],
+ "Cafeink.dalat":[1.4,3],
+ "Sân bay Liên Khương":[33.8,30],
+ "Én Nè Cottage":[4.7,6],
+ "Khu Vườn Mùa Hè":[3.0,5],
+ "Betonabe":[1.1,2],
+ "Cây Cam Ngọt":[5.0,6],
+ "Bánh mì xíu mại Ri 79 (Thông Thiên Học)":[2.1,4],
+ "Đồi Cỏ Hồng (Đồi Cô Dâu)":[13.9,23],
+ "Bánh ướt lòng gà Hằng":[2.5,4]
+});
