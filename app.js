@@ -388,16 +388,75 @@ let vlog=0, day=0, onlySaved=false, overall=false, selectedPlace=null;
 let searchText='', categoryFilter='', sortBy='frequency', statusFilter='', onlyOverallSaved=false;
 const $=id=>document.getElementById(id);
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function save(i){
-  const n=key(rows[i]);
-  saved.has(n)?saved.delete(n):saved.add(n);
+const SUPABASE_URL='https://rvghllssppmtutsnzpap.supabase.co/rest/v1/dalat_favorites';
+const SUPABASE_KEY='sb_publishable_HSntLkusqZV5RCLAWrhp-w_EePLMnN8';
+const SUPABASE_HEADERS={apikey:SUPABASE_KEY,Authorization:'Bearer '+SUPABASE_KEY};
+let favVersion=0, syncSeq=0;
+const inFlightKeys=new Set(), pendingKeyOps=new Map();
+function persistLocalFav(){
   try{localStorage.dalatFav=JSON.stringify([...saved])}catch{}
+}
+function sameSaved(a,b){
+  if(a.size!==b.size)return false;
+  for(const k of a)if(!b.has(k))return false;
+  return true;
+}
+function refreshFavUI(){
   $('fav').textContent='♥ Đã lưu · '+saved.size;
+  const sc=$('savedCount');
+  if(sc)sc.textContent=saved.size;
   document.querySelectorAll('.heart').forEach(b=>{
     const active=saved.has(key(rows[+b.dataset.i]));
     b.textContent=active?'♥':'♡';b.setAttribute('aria-pressed',active);
   });
-  if(onlySaved||overall)render();
+  if(onlySaved)render();
+  else if(overall&&onlyOverallSaved)renderTable();
+}
+function flushCloudKey(k){
+  if(inFlightKeys.has(k)||!pendingKeyOps.has(k))return;
+  const want=pendingKeyOps.get(k);
+  pendingKeyOps.delete(k);
+  inFlightKeys.add(k);
+  const req=want
+    ?fetch(SUPABASE_URL,{
+      method:'POST',
+      headers:{...SUPABASE_HEADERS,'Content-Type':'application/json',Prefer:'resolution=merge-duplicates'},
+      body:JSON.stringify({place_key:k})
+    })
+    :fetch(SUPABASE_URL+'?place_key=eq.'+encodeURIComponent(k),{
+      method:'DELETE',
+      headers:SUPABASE_HEADERS
+    });
+  req.catch(()=>{}).finally(()=>{
+    inFlightKeys.delete(k);
+    if(pendingKeyOps.has(k))flushCloudKey(k);
+  });
+}
+async function syncFromCloud(){
+  if(inFlightKeys.size||pendingKeyOps.size)return;
+  const startVersion=favVersion, reqId=++syncSeq;
+  try{
+    const res=await fetch(SUPABASE_URL+'?select=place_key',{headers:SUPABASE_HEADERS,cache:'no-store'});
+    if(!res.ok)return;
+    const data=await res.json();
+    if(!Array.isArray(data))return;
+    if(reqId!==syncSeq||startVersion!==favVersion||inFlightKeys.size||pendingKeyOps.size)return;
+    const next=new Set(data.map(x=>x&&typeof x.place_key==='string'?x.place_key:'').filter(Boolean));
+    const changed=!sameSaved(saved,next);
+    saved=next;
+    persistLocalFav();
+    if(changed)refreshFavUI();
+  }catch{}
+}
+function save(i){
+  const k=key(rows[i]);
+  const adding=!saved.has(k);
+  adding?saved.add(k):saved.delete(k);
+  favVersion++;
+  persistLocalFav();
+  refreshFavUI();
+  pendingKeyOps.set(k,adding);
+  flushCloudKey(k);
 }
 function pickVlog(i){vlog=i;day=0;onlySaved=false;overall=false;selectedPlace=null;render()}
 function choose(d){day=d;onlySaved=false;overall=false;selectedPlace=null;render()}
@@ -443,7 +502,7 @@ const statusText=g=>[...new Set(g.list.map(r=>r.status))].join(' / ');
 const options=(values,selected)=>values.map(([v,l])=>'<option value="'+esc(v)+'" '+(v===selected?'selected':'')+'>'+esc(l)+'</option>').join('');
 function renderOverall(){
  const all=records(),cats=[...new Set(all.map(g=>g.r.category))].sort((a,b)=>a.localeCompare(b,'vi'));
- $('grid').innerHTML='<div class="overall"><div class="summary-strip"><div><b>'+all.length+'</b><small>địa điểm / mục</small></div><div><b>'+vlogs.length+'</b><small>vlog</small></div><div><b>'+rows.length+'</b><small>mốc timeline</small></div><div><b>'+saved.size+'</b><small>đã lưu</small></div></div><div class="filters"><label>Tìm địa điểm<input id="searchPlace" placeholder="Tên, địa chỉ hoặc hoạt động…" value="'+esc(searchText)+'" oninput="searchText=this.value;renderTable()"></label><label>Loại hình<select onchange="categoryFilter=this.value;renderTable()">'+options([['','Tất cả'],...cats.map(c=>[c,c])],categoryFilter)+'</select></label><label>Trạng thái<select onchange="statusFilter=this.value;renderTable()">'+options([['','Tất cả'],...['Đã ghé','Ghé hụt','Dự định','Chưa rõ','Chỉ nhắc đến','Đi ngang'].map(c=>[c,c])],statusFilter)+'</select></label><label>Sắp xếp<select onchange="sortBy=this.value;renderTable()">'+options([['frequency','Số vlog giảm dần'],['rating','Đánh giá cao nhất'],['reviews','Nhiều đánh giá nhất'],['market','Gần chợ nhất'],['home','Gần hom nhất'],['name','Tên A–Z']],sortBy)+'</select></label><label class="check"><input type="checkbox" '+(onlyOverallSaved?'checked':'')+' onchange="onlyOverallSaved=this.checked;renderTable()"> Chỉ đã lưu</label></div><div class="table-caption" id="countSummary"></div><div class="table-scroll"><table><thead><tr><th>Địa điểm</th><th>Loại hình</th><th>Vlog / lượt ghé</th><th>Trạng thái</th><th>Đánh giá</th><th>Giờ mở cửa</th><th>Giá vlog / tra cứu</th><th>Từ Lac House</th><th>Đến Chợ Đà Lạt</th><th>Lưu</th></tr></thead><tbody id="placeTable"></tbody></table></div><p class="data-note">Các lượt ghé hụt, đi ngang, dự định và chỉ nhắc đến không tính là lượt đã ghé. Mục chưa rõ danh tính được giữ riêng theo vlog. Khoảng cách thiếu dữ liệu xếp cuối; giá trong vlog không phải giá hiện tại.</p></div>';
+ $('grid').innerHTML='<div class="overall"><div class="summary-strip"><div><b>'+all.length+'</b><small>địa điểm / mục</small></div><div><b>'+vlogs.length+'</b><small>vlog</small></div><div><b>'+rows.length+'</b><small>mốc timeline</small></div><div><b id="savedCount">'+saved.size+'</b><small>đã lưu</small></div></div><div class="filters"><label>Tìm địa điểm<input id="searchPlace" placeholder="Tên, địa chỉ hoặc hoạt động…" value="'+esc(searchText)+'" oninput="searchText=this.value;renderTable()"></label><label>Loại hình<select onchange="categoryFilter=this.value;renderTable()">'+options([['','Tất cả'],...cats.map(c=>[c,c])],categoryFilter)+'</select></label><label>Trạng thái<select onchange="statusFilter=this.value;renderTable()">'+options([['','Tất cả'],...['Đã ghé','Ghé hụt','Dự định','Chưa rõ','Chỉ nhắc đến','Đi ngang'].map(c=>[c,c])],statusFilter)+'</select></label><label>Sắp xếp<select onchange="sortBy=this.value;renderTable()">'+options([['frequency','Số vlog giảm dần'],['rating','Đánh giá cao nhất'],['reviews','Nhiều đánh giá nhất'],['market','Gần chợ nhất'],['home','Gần hom nhất'],['name','Tên A–Z']],sortBy)+'</select></label><label class="check"><input type="checkbox" '+(onlyOverallSaved?'checked':'')+' onchange="onlyOverallSaved=this.checked;renderTable()"> Chỉ đã lưu</label></div><div class="table-caption" id="countSummary"></div><div class="table-scroll"><table><thead><tr><th>Địa điểm</th><th>Loại hình</th><th>Vlog / lượt ghé</th><th>Trạng thái</th><th>Đánh giá</th><th>Giờ mở cửa</th><th>Giá vlog / tra cứu</th><th>Từ Lac House</th><th>Đến Chợ Đà Lạt</th><th>Lưu</th></tr></thead><tbody id="placeTable"></tbody></table></div><p class="data-note">Các lượt ghé hụt, đi ngang, dự định và chỉ nhắc đến không tính là lượt đã ghé. Mục chưa rõ danh tính được giữ riêng theo vlog. Khoảng cách thiếu dữ liệu xếp cuối; giá trong vlog không phải giá hiện tại.</p></div>';
  renderTable();
 }
 function renderTable(){
@@ -479,3 +538,5 @@ function render(){
   $('source').href='https://youtu.be/'+vlogs[vlog].id;
 }
 render();
+syncFromCloud();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')syncFromCloud();});
