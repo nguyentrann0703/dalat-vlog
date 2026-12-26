@@ -272,7 +272,7 @@ const ids=['4lrlCXrkjrM','dy43hjqVaJE','QHw1P8jwjKM','CtKoEQJHO94','sgZdjRu4I2Q'
 20.1C 0:25 Đồi Chè Cầu Đất|Đi xe Xanh SM (~5 tiếng từ Vĩnh Hy, có dừng nghỉ và gặp mưa); tài xế ghé khu tua pin gió Đồi Chè Cầu Đất (1:08) cho ngắm hoàng hôn và biển mây. Lưu ý từ vùng nắng nóng lên dễ sốc nhiệt, cần mang sẵn áo khoác ấm.|Tham quan & cảnh quan|Đã ghé|Đối chiếu phụ đề chính chủ
 20.1Đ 2:10 Lagom Homestay|Tự check-in/check-out buổi tối, có 2 chú mèo. Nguyên căn 2 phòng ngủ, tầng hầm là bếp và phòng quản gia (room tour lúc check-out ngày 3 ở 11:43); sáng ngày 2 kết hợp chụp ảnh quần áo ở hom.|Lưu trú|Đã ghé|Đối chiếu phụ đề chính chủ · chưa xác minh cơ sở
 20.2S 3:44 Bánh ướt lòng gà Long|Món ăn sáng quen thuộc mỗi lần lên Đà Lạt vì vlogger rất thích (chủ sở hữu xác nhận là Bánh ướt lòng gà Long / Long Chuyên tại Hẻm 202 Phan Đình Phùng).|Ăn uống|Đã ghé|Mốc đối chiếu phụ đề · địa điểm do bạn xác nhận, đối chiếu Google Maps
-20.2Đ 7:41 Quán đồ nướng tối ngày 2 ?|Trời lạnh đi ăn đồ nướng buổi tối cùng nhóm (bắt đầu nhắc từ 6:40); video không nêu tên quán.|Ăn uống|Đã ghé|Mốc và hoạt động đối chiếu phụ đề · chưa rõ tên
+20.2Đ 7:41 Cửa hàng nướng Mậu Dịch|Trời lạnh đi ăn đồ nướng buổi tối cùng nhóm (bắt đầu nhắc từ 6:40; chủ sở hữu xác nhận là Cửa hàng nướng Mậu Dịch tại 28B Trần Hưng Đạo).|Ăn uống|Đã ghé|Mốc đối chiếu phụ đề · địa điểm do bạn xác nhận, đối chiếu Google Maps
 20.3S 10:49 quyen. coffee|Ghé sau bữa sáng (phụ đề ghi Quyền cà phê); nằm trong con ngõ khu biệt thự (vlogger nhớ tên Biệt Thự Hoa Hồng), không gian sáng chill. Vlogger nhắc mở 6:00–10:00 và nghỉ khi thời tiết xấu, nên xem Story Instagram trước.|Cà phê & đồ uống|Đã ghé|Đối chiếu phụ đề chính chủ · khớp hồ sơ quyen. coffee|Từ ~20k+|Phụ đề lúc 10:59 ("hai mấy k")
 20.3U 12:42 É Mai Homestay|Trả phòng Lagom chuyển sang Émai Bed and Breakfast (cơ sở 1 Thi Sách); phòng có gác xép, bàn bếp và bàn trà.|Lưu trú|Đã ghé|Đối chiếu phụ đề chính chủ · khớp cơ sở 1 Thi Sách|1 triệu/đêm|Phụ đề lúc 12:56
 20.4S 15:08 Émai Tea Gardens|Ăn sáng đồ Tây tại Émai; tráng miệng có đĩa hoa quả kèm sốt/lên men ăn lạ miệng và ngon.|Ăn uống|Đã ghé|Đối chiếu phụ đề chính chủ · khớp cơ sở 1 Thi Sách
@@ -465,6 +465,7 @@ if(saved.delete('v7:Quán cơm nhà của Wen ?')||saved.delete('Quán cơm nhà
 for(const old of ['v9:Quán cơm cà ri Nhật của Thiên Ái ?','Quán cơm cà ri Nhật của Thiên Ái ?'])if(saved.delete(old))saved.add('Chairo Curry Đà Lạt');
 for(const old of ['v10:Quán nướng gần chỗ ở ?','Quán nướng gần chỗ ở ?'])if(saved.delete(old))saved.add('Trạm Nắng BBQ & More');
 for(const old of ['v19:Quán bánh ướt lòng gà sáng ngày 2 ?','Quán bánh ướt lòng gà sáng ngày 2 ?'])if(saved.delete(old))saved.add('Bánh ướt lòng gà Long');
+if(saved.delete('v19:Quán đồ nướng tối ngày 2 ?'))saved.add('Cửa hàng nướng Mậu Dịch');
 for(const r of rows)if(r.n.includes('?')&&saved.delete(r.n))saved.add(key(r));
 try{localStorage.dalatFav=JSON.stringify([...saved])}catch{}
 let vlog=0, day=0, onlySaved=false, overall=false, selectedPlace=null;

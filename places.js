@@ -1919,6 +1919,20 @@ Object.assign(placeInfo,{
   coordinateSource:"https://www.google.com/maps/dir/?api=1&destination=11.9369325,108.4350586",
   route:[3.3,5],
   note:"Điểm 4,2/5 (356 đánh giá) và giờ mở cửa kiểm tra trực tiếp trên Google Maps ngày 26/12/2026. Đúng quán Rốt đường Trần Phú trong phụ đề chính chủ Vlog 28 (sửa từ ASR 'quán Rố' trên Sheet 3)."
+ },
+ "Cửa hàng nướng Mậu Dịch":{
+  id:"ChIJR7Jp9NUTcTERTNZet5Krotg",mapName:"Cửa hàng nướng Mậu Dịch",
+  address:"28B Đường Trần Hưng Đạo, Xuân Hương - Đà Lạt, Lâm Đồng",
+  rating:4.3,reviews:1910,
+  hours:"16:00–22:30 hằng ngày",
+  type:"BBQ · nướng than hoa",
+  price:"Khoảng 60–150k/món; ~150–250k/người (tham khảo)",
+  priceSource:"https://langthangdalat.com/dia-diem/cua-hang-nuong-mau-dich/",
+  source:"https://maps.app.goo.gl/eVLkSZP4yuY7CAN26",
+  coords:[11.9396073,108.4577468],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9396073,108.4577468&query_place_id=ChIJR7Jp9NUTcTERTNZet5Krotg",
+  route:[4.9,7],
+  note:"Điểm 4,3/5 (1.910 đánh giá Google qua Lang Thang Đà Lạt; Google Maps xác nhận 4,3/5 sao và giờ mở cửa từ 16:00 ngày 26/12/2026). Quán thường đông từ 18:00, nên đặt bàn trước."
  }
 });
 Object.assign(marketRoutes,{
@@ -1935,5 +1949,6 @@ Object.assign(marketRoutes,{
  "L'amour Flower Đà Lạt":[1.4,2],
  "Umami Yatai":[2.1,3],
  "Suối Tía":[13.0,21],
- "Bánh xèo Hải sản Rốt":[1.4,3]
+ "Bánh xèo Hải sản Rốt":[1.4,3],
+ "Cửa hàng nướng Mậu Dịch":[3.0,4]
 });
