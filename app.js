@@ -289,7 +289,7 @@ const ids=['4lrlCXrkjrM','dy43hjqVaJE','QHw1P8jwjKM','CtKoEQJHO94','sgZdjRu4I2Q'
 22.1S 0:47 Homestay của Bun ?|Tới home lúc 6:00 sáng gửi đồ, anh chủ nhiệt tình, có mấy bé chó hiếu khách; 6:30 thuê xe máy tại home (giá nhỉnh hơn chút nhưng xe mới, tiện). Trưa mua cà phê và bánh mang về đợi nhận phòng (3:40), check-in phòng đẹp (5:15).|Lưu trú|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
 22.1S 1:27 Bánh mì xíu mại số 41 ?|6:30 sáng ghé quán ruột mỗi lần đi Đà Lạt vì hợp gu nước dùng trong; video chỉ nói "số 41" không nêu tên đường (có hồ sơ quán 41 Yết Kiêu nhưng chưa xác nhận).|Ăn uống|Đã ghé|Đối chiếu transcript · chưa xác minh tên đường
 22.1S 1:56 Quán cà phê có 2 bé chó Bánh Mì & Sui ?|Quán chill, nước ngon, có bán đồ ăn sáng và 2 bé chó tên Bánh Mì & Sui; vô tình gặp bạn đang đi Đà Lạt tại đây. Video không nêu rõ tên quán.|Cà phê & đồ uống|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
-22.1T 2:40 Quán phở vị Bắc (nghe như Phở Ra) ?|Được khuyên ăn miến trộn nhưng gọi phở, chấm 8/10, hợp vị Bắc; đang ăn thì tiệm bị đứt dây điện mất điện. ASR ghi "Phở Ra" (có thể là Phở Nguyễn Gia nhưng chưa đủ căn cứ xác nhận).|Ăn uống|Đã ghé|Đối chiếu transcript · tên ASR chưa xác minh|~45k/phần|Lời kể lúc 2:59
+22.1T 2:40 Phở Nguyễn Gia|Được khuyên ăn miến trộn nhưng gọi phở, chấm 8/10, hợp vị Bắc; đang ăn thì tiệm bị đứt dây điện mất điện (chủ sở hữu xác nhận là Phở Nguyễn Gia tại 33 Ngô Quyền).|Ăn uống|Đã ghé|Mốc đối chiếu transcript · địa điểm do bạn xác nhận, đối chiếu Google Maps|~45k/phần|Lời kể lúc 2:59
 22.1C 6:17 Điểm ngắm hoàng hôn chiều ngày 1 ?|Chiều đi săn hoàng hôn nhưng không rõ hoàng hôn, quay chụp rồi đi ăn bánh tráng nướng; video không nêu tên địa điểm.|Tham quan & cảnh quan|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
 22.1Đ 7:17 Bánh tráng nướng Dì Đinh|Định ghé ăn nhưng quán quá đông nên bỏ qua, tìm quán gần đó ăn thay.|Ăn vặt|Ghé hụt|Đối chiếu transcript
 22.1Đ 7:23 Quán bánh tráng nướng gần Dì Đinh ?|Ghé đại quán gần Dì Đinh sau khi Dì Đinh quá đông; nhận xét ăn khá ngon. Video không nêu tên quán.|Ăn vặt|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
@@ -466,6 +466,7 @@ for(const old of ['v9:Quán cơm cà ri Nhật của Thiên Ái ?','Quán cơm c
 for(const old of ['v10:Quán nướng gần chỗ ở ?','Quán nướng gần chỗ ở ?'])if(saved.delete(old))saved.add('Trạm Nắng BBQ & More');
 for(const old of ['v19:Quán bánh ướt lòng gà sáng ngày 2 ?','Quán bánh ướt lòng gà sáng ngày 2 ?'])if(saved.delete(old))saved.add('Bánh ướt lòng gà Long');
 if(saved.delete('v19:Quán đồ nướng tối ngày 2 ?'))saved.add('Cửa hàng nướng Mậu Dịch');
+for(const old of ['v21:Quán phở vị Bắc (nghe như Phở Ra) ?','Quán phở vị Bắc (nghe như Phở Ra) ?'])if(saved.delete(old))saved.add('Phở Nguyễn Gia');
 for(const r of rows)if(r.n.includes('?')&&saved.delete(r.n))saved.add(key(r));
 try{localStorage.dalatFav=JSON.stringify([...saved])}catch{}
 let vlog=0, day=0, onlySaved=false, overall=false, selectedPlace=null;

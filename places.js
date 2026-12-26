@@ -845,7 +845,7 @@ Object.assign(placeInfo, {
   },
   "Phở Nguyễn Gia": {
     "mapName": "Phở Nguyễn Gia",
-    "address": "33 Ngô Quyền, Đà Lạt",
+    "address": "33 Ngô Quyền, Cam Ly - Đà Lạt, Lâm Đồng",
     "hours": "06:00–19:30",
     "type": "Ăn uống",
     "route": [
@@ -856,8 +856,8 @@ Object.assign(placeInfo, {
       11.951338,
       108.4300999
     ],
-    "coordinateSource": "https://queolua.vn/dia-diem/pho-nguyen-gia",
-    "source": "https://queolua.vn/dia-diem/pho-nguyen-gia",
+    "coordinateSource": "https://www.google.com/maps/place/Ph%E1%BB%9F+Nguy%E1%BB%85n+Gia/@11.9513432,108.427525,17z/data=!4m6!3m5!1s0x317113bf52c1a8b7:0xa93916a850f8e27f!8m2!3d11.951338!4d108.4300999!16s%2Fg%2F11np35dv1n",
+    "source": "https://maps.app.goo.gl/2UQn8r2cXKWXC4kB8",
     "id": "ChIJt6jBUr8TcTERf-L4UKgWOak",
     "rating": 4.2,
     "reviews": 647
