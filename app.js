@@ -427,7 +427,7 @@ function flushCloudKey(k){
       method:'DELETE',
       headers:SUPABASE_HEADERS
     });
-  req.catch(()=>{}).finally(()=>{
+  req.then(r=>r.text()).catch(()=>{}).finally(()=>{
     inFlightKeys.delete(k);
     if(pendingKeyOps.has(k))flushCloudKey(k);
   });
