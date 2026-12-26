@@ -1391,3 +1391,84 @@ Object.assign(marketRoutes,{
  "Cơm nhà Đôi Đũa":[3.2,7],"Banla Boutique Hotel":[4.0,8],"OM Nướng Đà Lạt":[3.0,6],
  "Dalat Camp":[21.4,43],"Canelés Dalat":[1.0,4],"quyen. coffee":[3.5,8]
 });
+
+// Vlog 20–22 · hồ sơ đối chiếu ngày 26/12/2026.
+Object.assign(placeInfo,{
+ "Đồi Chè Cầu Đất":{
+  id:"ChIJw3brp90WcTERTv8rLO16P2U",mapName:"Đồi Chè Cầu Đất",
+  address:"Xuân Trường - Đà Lạt, Lâm Đồng",
+  hours:"06:00–18:00 (khu vực tham quan ngoài trời / săn mây có thể sớm hơn)",
+  type:"Đồi chè · điện gió · săn mây",
+  price:"Miễn phí khu đồi chè; dịch vụ cầu gỗ / tour riêng ~90–150k (tham khảo)",
+  source:"https://langthangdalat.com/dia-diem/doi-che-cau-dat/",
+  coords:[11.8790807,108.5605075],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.8790807,108.5605075&query_place_id=ChIJw3brp90WcTERTv8rLO16P2U",
+  route:[25.9,35],
+  note:"Google Maps hiển thị 4,4/5 sao (chưa đối chiếu số lượt đánh giá chính xác). Trong vlog dừng ngắm hoàng hôn khu tua pin gió Cầu Đất; đường xa trung tâm ~26 km."
+ },
+ "Lagom Homestay":{
+  type:"Lưu trú",ambiguous:true,
+  address:"Có nhiều cơ sở tên Lagom tại Đà Lạt (KQH Hoàng Diệu, Hoàng Hoa Thám, gần bến xe Tô Hiến Thành)",
+  source:"https://www.google.com/maps/search/?api=1&query=Lagom+Homestay+Da+Lat",
+  note:"Vlog mô tả nguyên căn 2 phòng ngủ, tầng hầm bếp/phòng quản gia, tự check-in và có 2 mèo, nhưng không nêu địa chỉ; chưa xác minh đúng cơ sở để gán điểm hay khoảng cách."
+ },
+ "Tiệm cà phê Linh":{
+  id:"ChIJgwM9JiATcTERPSrhKmxoNO8",mapName:"Tiệm cà phê Linh",
+  address:"Hẻm 116 Hùng Vương, Đà Lạt",rating:4.7,reviews:429,
+  hours:"07:00–20:00 hằng ngày",type:"Cà phê · nhà gỗ & hoa",
+  price:"Khoảng 50–65k/món (tham khảo)",
+  source:"https://langthangdalat.com/dia-diem/tiem-ca-phe-linh/",
+  coords:[11.9384045,108.4823265],
+  coordinateSource:"https://www.google.com/maps/search/?api=1&query=11.9384045,108.4823265&query_place_id=ChIJgwM9JiATcTERPSrhKmxoNO8",
+  route:[7.0,13],
+  routeNote:"Tuyến ô tô ước tính tới khu hẻm 116 Hùng Vương (cạnh Cheo Veooo); đoạn cuối hẻm nhỏ có thể cần đi bộ.",
+  note:"Điểm 4,7/5 (429 đánh giá Google) tổng hợp qua Lang Thang Đà Lạt và đối chiếu Google Maps ngày 26/12/2026."
+ },
+ "Cơm tiệm A Vũ":{
+  mapName:"Cơm tiệm A Vũ",address:"20 Huyền Trân Công Chúa, Đà Lạt",
+  hours:"Mở từ 10:30 (hồ sơ Maps; các nguồn ghi khoảng 10:30–19:00/20:30)",
+  type:"Cơm nhà · món miền Tây",price:"Khoảng 100–200k/người (tham khảo)",
+  source:"https://www.google.com/maps/place/C%C6%A1m+ti%E1%BB%87m+A+V%C5%A9/@11.9376183,108.4239933,17z/data=!3m1!4b1!4m6!3m5!1s0x31711397df67c507:0xfe2c1eba37da4761!8m2!3d11.9376183!4d108.4239933!16s%2Fg%2F11h00xlp9w",
+  coords:[11.9376183,108.4239933],
+  coordinateSource:"https://www.google.com/maps/dir/?api=1&destination=11.9376183,108.4239933",
+  route:[3.1,7],
+  note:"Google Maps hiển thị 4,2/5 sao (chưa đối chiếu số lượt đánh giá chính xác). Sửa từ Sheet 3 ghi nhầm 'Cơm Tiệm A Phủ'; thương hiệu từng có thêm cơ sở khác ở Đà Lạt nên nên kiểm tra địa chỉ đang mở."
+ },
+ "Lẩu Gà Lá É Tao Ngộ":{
+  type:"Lẩu gà lá é",ambiguous:true,
+  address:"Nhiều cơ sở tại Đà Lạt (gốc 10 Bis / 5 đường 3/4, 30 Bùi Thị Xuân, 28B Hải Thượng, 89 Hai Bà Trưng...)",
+  source:"https://www.google.com/maps/search/?api=1&query=Lau+Ga+La+E+Tao+Ngo+Da+Lat",
+  note:"Thương hiệu có nhiều chi nhánh và quán trùng tên tại Đà Lạt; vlog không nêu địa chỉ nên không gán đánh giá hay khoảng cách của một cơ sở cụ thể."
+ },
+ "Bánh tráng nướng Cô Hạnh":{
+  mapName:"Bánh tráng nướng cô Hạnh",
+  address:"31 Khu Hòa Bình, Đà Lạt (theo vlog và hồ sơ Khu Hòa Bình)",
+  hours:"Khoảng 22:00–01:00 (theo vlog và review Khu Hòa Bình)",
+  type:"Ăn vặt đêm · bánh tráng nướng",
+  price:"Khoảng 15–35k/bánh (tham khảo); khô cá bống 20k/con trong vlog",
+  source:"https://www.google.com/maps/place/B%C3%A1nh+tr%C3%A1ng+n%C6%B0%E1%BB%9Bng+c%C3%B4+H%E1%BA%A1nh/@11.9438107,108.4364319,17z/data=!3m1!4b1!4m6!3m5!1s0x317113007765ca3b:0x7537b467e2bef6af!8m2!3d11.9438107!4d108.4364319!16s%2Fg%2F11_20wg5jj",
+  coords:[11.9438107,108.4364319],
+  coordinateSource:"https://www.google.com/maps/dir/?api=1&destination=11.9438107,108.4364319",
+  route:[2.7,7],
+  note:"Hồ sơ Google Maps tại Khu Hòa Bình chưa có điểm đánh giá. Lưu ý còn có địa chỉ Lô 73 KQH Phan Đình Phùng (15:00–22:00) trên một số trang review; vlog xác nhận ghé 31 Khu Hòa Bình lúc 22:30."
+ },
+ "Tháp VinaPhone Đà Lạt":{
+  mapName:"Tháp VNPT Lâm Đồng (Tháp VinaPhone Đà Lạt)",
+  address:"8 Trần Phú (gần giao lộ Lê Đại Hành / Nhà thờ Con Gà), Đà Lạt",
+  hours:"Không gian công cộng · thường thắp đèn buổi tối",
+  type:"Điểm chụp ảnh · ngoài trời",
+  price:"Miễn phí",
+  source:"https://www.google.com/maps/search/?api=1&query=11.93714,108.43864",
+  coords:[11.93714,108.43864],
+  coordinateSource:"https://mapcarta.com/search?q=11.93714%2C108.43864",
+  route:[3.7,8],
+  note:"Tháp ăng-ten VNPT gần Dốc Lê Đại Hành; giờ tắt đèn buổi tối có thể thay đổi theo ngày."
+ }
+});
+Object.assign(marketRoutes,{
+ "Đồi Chè Cầu Đất":[25.9,33],
+ "Tiệm cà phê Linh":[7.0,11],
+ "Cơm tiệm A Vũ":[2.6,6],
+ "Bánh tráng nướng Cô Hạnh":[1.1,4],
+ "Tháp VinaPhone Đà Lạt":[1.0,3]
+});

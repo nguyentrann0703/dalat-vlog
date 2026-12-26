@@ -1,4 +1,4 @@
-const ids=['4lrlCXrkjrM','dy43hjqVaJE','QHw1P8jwjKM','CtKoEQJHO94','sgZdjRu4I2Q','PTArXDTp2jw','6QKLpd_oX44','dFIRxVxxODE','ctq5R_P4OD0','M5RpJV7dkjE','ZJPg1zPb3n4','cFDbtVZW-X0','l6zua8b9yMk','thEiULfl1Nk','ridclrQlLj4','NzL-6t0pke0','9NYVcQd_L3U','QJl7N8fW_gg','ZGJKazIXx_o'],rows=`11S 2:21 Miền Du Mục|Săn mây, đón bình minh
+const ids=['4lrlCXrkjrM','dy43hjqVaJE','QHw1P8jwjKM','CtKoEQJHO94','sgZdjRu4I2Q','PTArXDTp2jw','6QKLpd_oX44','dFIRxVxxODE','ctq5R_P4OD0','M5RpJV7dkjE','ZJPg1zPb3n4','cFDbtVZW-X0','l6zua8b9yMk','thEiULfl1Nk','ridclrQlLj4','NzL-6t0pke0','9NYVcQd_L3U','QJl7N8fW_gg','ZGJKazIXx_o','z7GrzRDTR_4','o1SQBnNPRZw','HcaBfF0Cg84'],rows=`11S 2:21 Miền Du Mục|Săn mây, đón bình minh
 11S 4:31 Bún bò bốc khói Đoàn Viên|Ăn sáng · 29 Trần Phú
 11S 5:44 Đường Đống Đa|Ngắm hoa, chụp ảnh
 11S 7:40 Cái Cốc Mẻ|Cà phê vỏ chanh kem mặn, chanh dây, flan trà bá tước
@@ -268,7 +268,50 @@ const ids=['4lrlCXrkjrM','dy43hjqVaJE','QHw1P8jwjKM','CtKoEQJHO94','sgZdjRu4I2Q'
 19.2Đ 14:50 Quán lẩu kim chi ghẹ ?|Ghẹ sống trong bể, thịt chắc ngọt, hải sản chấm muối ớt xanh; khen ngon, chủ nhiệt tình. Chưa rõ tên quán.|Ăn uống|Đã ghé|Đối chiếu chương chính chủ và transcript · chưa rõ tên
 19.3S 17:02 quyen. coffee|Xe cà phê trong hẻm nhỏ gần khách sạn, bàn ghế ven đường và nhạc chill; nhóm trả thêm phí check-out muộn.|Cà phê & đồ uống|Đã ghé|Đối chiếu chương chính chủ và hồ sơ quán
 19.3T 17:48 Banla Boutique Hotel|Nghỉ ở phòng, đặt giao bánh ướt lòng gà và bánh tráng cuốn về ăn trưa.|Ăn uống|Đã ghé|Đối chiếu chương chính chủ và transcript
-19.3Đ 18:10 Quán lẩu bò Phan Rang ?|Check-out 18h rồi ăn gần khách sạn; bò nướng ăn với xà lách, lẩu nước trong ngọt từ củ cải, không có khoai môn. Chưa rõ tên.|Ăn uống|Đã ghé|Đối chiếu chương chính chủ và transcript · chưa rõ tên`.split('\n').map((r,i)=>{let [a,t,...b]=r.split(' '),[n,d,cat,st,verified,vprice,pevidence]=b.join(' ').split('|'),[m,s]=t.split(':').map(Number);let code=a.match(/^(\d+)\.(\d+)(.+)$/);return {i,v:code?+code[1]-1:+a[0]-1,j:code?+code[2]:+a[1],k:code?code[3]:a[2],t,n,d,cat,st,verified,vprice,pevidence,time:m*60+s}})
+19.3Đ 18:10 Quán lẩu bò Phan Rang ?|Check-out 18h rồi ăn gần khách sạn; bò nướng ăn với xà lách, lẩu nước trong ngọt từ củ cải, không có khoai môn. Chưa rõ tên.|Ăn uống|Đã ghé|Đối chiếu chương chính chủ và transcript · chưa rõ tên
+20.1C 0:25 Đồi Chè Cầu Đất|Đi xe Xanh SM (~5 tiếng từ Vĩnh Hy, có dừng nghỉ và gặp mưa); tài xế ghé khu tua pin gió Đồi Chè Cầu Đất (1:08) cho ngắm hoàng hôn và biển mây. Lưu ý từ vùng nắng nóng lên dễ sốc nhiệt, cần mang sẵn áo khoác ấm.|Tham quan & cảnh quan|Đã ghé|Đối chiếu phụ đề chính chủ
+20.1Đ 2:10 Lagom Homestay|Tự check-in/check-out buổi tối, có 2 chú mèo. Nguyên căn 2 phòng ngủ, tầng hầm là bếp và phòng quản gia (room tour lúc check-out ngày 3 ở 11:43); sáng ngày 2 kết hợp chụp ảnh quần áo ở hom.|Lưu trú|Đã ghé|Đối chiếu phụ đề chính chủ · chưa xác minh cơ sở
+20.2S 3:44 Quán bánh ướt lòng gà sáng ngày 2 ?|Món ăn sáng quen thuộc mỗi lần lên Đà Lạt vì vlogger rất thích; video không nêu tên quán.|Ăn uống|Đã ghé|Mốc và hoạt động đối chiếu phụ đề · chưa rõ tên
+20.2Đ 7:41 Quán đồ nướng tối ngày 2 ?|Trời lạnh đi ăn đồ nướng buổi tối cùng nhóm (bắt đầu nhắc từ 6:40); video không nêu tên quán.|Ăn uống|Đã ghé|Mốc và hoạt động đối chiếu phụ đề · chưa rõ tên
+20.3S 10:49 quyen. coffee|Ghé sau bữa sáng (phụ đề ghi Quyền cà phê); nằm trong con ngõ khu biệt thự (vlogger nhớ tên Biệt Thự Hoa Hồng), không gian sáng chill. Vlogger nhắc mở 6:00–10:00 và nghỉ khi thời tiết xấu, nên xem Story Instagram trước.|Cà phê & đồ uống|Đã ghé|Đối chiếu phụ đề chính chủ · khớp hồ sơ quyen. coffee|Từ ~20k+|Phụ đề lúc 10:59 ("hai mấy k")
+20.3U 12:42 É Mai Homestay|Trả phòng Lagom chuyển sang Émai Bed and Breakfast (cơ sở 1 Thi Sách); phòng có gác xép, bàn bếp và bàn trà.|Lưu trú|Đã ghé|Đối chiếu phụ đề chính chủ · khớp cơ sở 1 Thi Sách|1 triệu/đêm|Phụ đề lúc 12:56
+20.4S 15:08 Émai Tea Gardens|Ăn sáng đồ Tây tại Émai; tráng miệng có đĩa hoa quả kèm sốt/lên men ăn lạ miệng và ngon.|Ăn uống|Đã ghé|Đối chiếu phụ đề chính chủ · khớp cơ sở 1 Thi Sách
+20.4U 16:59 Tiệm bánh nổi tiếng cơ sở mới ?|Vlogger nhắc tiệm bánh nổi tiếng ở Đà Lạt có chi nhánh Sài Gòn, cơ sở cũ nhà gỗ sân vườn vintage đã bị cháy nên ghé cơ sở mới; video không nêu tên tiệm.|Ăn vặt|Đã ghé|Mốc và hoạt động đối chiếu phụ đề · chưa rõ tên
+21.1S 0:53 Bến xe liên tỉnh Đà Lạt|Tập 1 (chuyến 4N3Đ): đi xe giường nằm Phương Trang chuyến 00:35 từ Bến xe Miền Đông mới, tới Đà Lạt lúc 6:15 sáng và lên xe trung chuyển về homestay (chưa nêu trực tiếp tên bến, tuyến Phương Trang trả tại Bến xe liên tỉnh Đà Lạt).|Di chuyển|Đã ghé|Đối chiếu transcript · tuyến Phương Trang đến Đà Lạt|290k/chiều|Lời kể lúc 1:07
+21.1S 1:49 Quán bún bò gần chợ ?|Gửi đồ tại homestay và thuê xe máy xong ghé ăn sáng; quán bán nhiều món (bún bò, bún mọc, bún riêu giò, mì Quảng). Khen rau ăn kèm tươi; video không nêu tên quán.|Ăn uống|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+21.1S 2:45 Tiệm cà phê Linh|Nằm kế bên Cheo Veooo (hẻm 116 Hùng Vương); không gian chill, trồng nhiều hoa. Gọi bạc xỉu nóng khen thơm ngon; nhắc đã từng đi Cheo Veooo nhiều lần.|Cà phê & đồ uống|Đã ghé|Đối chiếu transcript và hồ sơ quán
+21.1T 5:32 Cơm tiệm A Vũ|Ghé lần thứ 3; gọi cá kho và sườn, có sẵn cơm, canh, xà lách và trái cây đi kèm. Đông khách ngay khi mở cửa, nhận xét ngon và rẻ. (Sheet 3 ghi nhầm A Phủ do ASR lúc 5:40; ở 5:32 ASR ghi A Vũ, khớp quán thực tế tại Đà Lạt).|Ăn uống|Đã ghé|Đối chiếu transcript · sửa tên từ Sheet 3 (A Phủ → A Vũ)
+21.1C 6:12 Cali Homestay ?|Nhận phòng lúc hơn 13:00 (sáng đã gửi đồ lúc 1:45); nằm trên đồi nhỏ, view nhìn ra thác Cam Ly, phòng tiện nghi, nghỉ trưa đến 15:30. ASR ghi Cali Homestay; chưa xác minh chắc chắn giữa Caly Homestay (108 Hoàng Diệu) hay cơ sở khác.|Lưu trú|Đã ghé|Tên nghe là Cali Homestay · chưa xác minh cơ sở
+21.1C 8:48 Hồ Tuyền Lâm|Chiều chạy ra bờ hồ ngồi chill ngắm hoàng hôn (chỉ có chút hoàng hôn nhẹ); chưa nêu đoạn bờ hồ cụ thể.|Tham quan & cảnh quan|Đã ghé|Đối chiếu transcript
+21.1Đ 10:17 Lẩu Gà Lá É Tao Ngộ|Quán quen từng ăn, full bàn vì đông khách đoàn; khen nước nóng, thịt gà mềm, đặc biệt măng rất ngon. Thương hiệu có nhiều cơ sở tại Đà Lạt, vlog chưa nêu chi nhánh.|Ăn uống|Đã ghé|Đối chiếu transcript · chưa xác minh chi nhánh|250k/nồi 2 người|Lời kể lúc 10:26
+21.1Đ 11:48 Bánh tráng nướng Cô Hạnh|Ra ăn lúc 22:30 (gửi xe chỗ Mắt kính Sài Gòn rồi đi bộ vào khu chợ), quán ở 31 Khu Hòa Bình, mở từ ~22:00 rất đông. Bánh tráng trứng lòng đào đợi ~45 phút, vỏ giòn ngon; kèm sữa đậu nành nóng không đường và khô cá bống nướng.|Ăn vặt|Đã ghé|Đối chiếu transcript · xác định 31 Khu Hòa Bình|20k/con khô cá bống nướng|Lời kể lúc 12:33
+22.1S 0:29 Bến xe liên tỉnh Đà Lạt|Xuống bến xe Đà Lạt, định đặt xe trên app nhưng đi theo chú tài xế mời tại bến (giá đắt hơn app nhưng chú dễ thương). Bổ sung từ transcript ngoài Sheet 3.|Di chuyển|Đã ghé|Đối chiếu transcript · bổ sung ngoài Sheet 3
+22.1S 0:47 Homestay của Bun ?|Tới home lúc 6:00 sáng gửi đồ, anh chủ nhiệt tình, có mấy bé chó hiếu khách; 6:30 thuê xe máy tại home (giá nhỉnh hơn chút nhưng xe mới, tiện). Trưa mua cà phê và bánh mang về đợi nhận phòng (3:40), check-in phòng đẹp (5:15).|Lưu trú|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.1S 1:27 Bánh mì xíu mại số 41 ?|6:30 sáng ghé quán ruột mỗi lần đi Đà Lạt vì hợp gu nước dùng trong; video chỉ nói "số 41" không nêu tên đường (có hồ sơ quán 41 Yết Kiêu nhưng chưa xác nhận).|Ăn uống|Đã ghé|Đối chiếu transcript · chưa xác minh tên đường
+22.1S 1:56 Quán cà phê có 2 bé chó Bánh Mì & Sui ?|Quán chill, nước ngon, có bán đồ ăn sáng và 2 bé chó tên Bánh Mì & Sui; vô tình gặp bạn đang đi Đà Lạt tại đây. Video không nêu rõ tên quán.|Cà phê & đồ uống|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.1T 2:40 Quán phở vị Bắc (nghe như Phở Ra) ?|Được khuyên ăn miến trộn nhưng gọi phở, chấm 8/10, hợp vị Bắc; đang ăn thì tiệm bị đứt dây điện mất điện. ASR ghi "Phở Ra" (có thể là Phở Nguyễn Gia nhưng chưa đủ căn cứ xác nhận).|Ăn uống|Đã ghé|Đối chiếu transcript · tên ASR chưa xác minh|~45k/phần|Lời kể lúc 2:59
+22.1C 6:17 Điểm ngắm hoàng hôn chiều ngày 1 ?|Chiều đi săn hoàng hôn nhưng không rõ hoàng hôn, quay chụp rồi đi ăn bánh tráng nướng; video không nêu tên địa điểm.|Tham quan & cảnh quan|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.1Đ 7:17 Bánh tráng nướng Dì Đinh|Định ghé ăn nhưng quán quá đông nên bỏ qua, tìm quán gần đó ăn thay.|Ăn vặt|Ghé hụt|Đối chiếu transcript
+22.1Đ 7:23 Quán bánh tráng nướng gần Dì Đinh ?|Ghé đại quán gần Dì Đinh sau khi Dì Đinh quá đông; nhận xét ăn khá ngon. Video không nêu tên quán.|Ăn vặt|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.1Đ 7:52 Chợ Đà Lạt|Tìm chụp photobooth trong khu Chợ mới Đà Lạt (lần đầu tưởng lỡ nhưng 9:46 quay lại chụp được) và ghé quầy dâu ruột mua hộp dâu 2 lạng (8:20).|Mua sắm|Đã ghé|Đối chiếu transcript
+22.1Đ 8:46 Tháp VinaPhone Đà Lạt|Ghé chụp ảnh tháp VinaPhone buổi tối (đi một mình khó chụp); sau khi ăn tối quay lại lần 2 lúc 10:56 kịp chụp 8 phút cuối trước khi tắt đèn (11:25).|Tham quan & cảnh quan|Đã ghé|Đối chiếu transcript
+22.1Đ 9:50 Cà phê Tùng|Ghé mua mang về bánh flan và yaourt phô mai dâu nhưng khách trước vừa mua cái flan cuối cùng nên chỉ mua được 2 hũ yaourt.|Ăn vặt|Đã ghé|Đối chiếu transcript
+22.1Đ 10:37 Quán bánh canh bột lọc đuôi heo ?|Quán từng muốn thử nhiều lần; bánh canh bột lọc nóng hợp trời lạnh, đuôi heo ngon, đáng thử. Video không nêu tên quán.|Ăn uống|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.2S 11:49 Đồi Măng Linh|Tối ngày 1 dự định 3:00 sáng dậy đi Đồi Măng Lin chụp bình minh nhưng phân vân vì đi một mình, sáng ngày 2 mệt ngủ tới 8:30 nên bỏ qua (12:31).|Tham quan & cảnh quan|Ghé hụt|Đối chiếu transcript
+22.2S 12:42 Quán cà phê nhiều mèo ở xa ?|Xuất phát hơn 9:30, tới nơi trưa nắng gắt nên mèo trốn nắng hết trong bụi không chơi được; khuyên đi sáng sớm. Video không nêu tên quán.|Cà phê & đồ uống|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.2T 14:35 Quán A L Cafe ?|Ghé vì có chú mèo (nhưng khá chảnh); quán hơi nhỏ khó ngồi nhóm đông, pha chế chuyên nghiệp, uống ổn. ASR ghi "a L cà phê" và vlogger cũng nói không chắc đọc đúng tên.|Cà phê & đồ uống|Đã ghé|Đối chiếu transcript · tên quán chưa xác minh
+22.2T 15:50 Hồ Xuân Hương|Ghé chụp hình quanh Hồ Xuân Hương.|Tham quan & cảnh quan|Đã ghé|Đối chiếu transcript
+22.2T 16:15 Quán lẩu ghẹ ?|Đi theo gợi ý chị họ nhưng quá đông, sợ đợi lâu nên bỏ qua; video không nêu tên quán.|Ăn uống|Ghé hụt|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.2T 16:32 Quán bánh bò ?|Ghé ăn thay thế sau khi quán lẩu ghẹ quá đông (ASR ghi "bánh bò", chưa đối chiếu hình ảnh xem có phải bánh bèo không); video không nêu tên quán.|Ăn vặt|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.2C 17:13 Quán cà phê ngắm hoàng hôn ở xa ?|Về nghỉ rồi ~16:00 chạy tới quán cà phê ở xa, vừa kịp còn 1 chỗ và ngắm được hoàng hôn rất đẹp (ở 17:13 vlogger nói nhầm "bình minh", sau đính chính hoàng hôn ở 17:55). Video không nêu tên quán.|Cà phê & đồ uống|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.2Đ 19:00 Quán đồ nướng tối ngày 2 ?|Ăn đồ nướng buổi tối trời lạnh rất ngon và no; video không nêu tên quán.|Ăn uống|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.2Đ 19:51 Tiệm kem & bánh trứng gà hot TikTok ?|Quán hot TikTok món bánh trứng gà kèm kem; do quá no nên chỉ gọi 2 viên kem (kem cà phê vị đắng nhẹ rất ngon, matcha bình thường). Video không nêu tên quán.|Ăn vặt|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.2Đ 20:38 Chợ đêm Đà Lạt|Đi bộ 2 vòng quanh chợ giữa trời lạnh 15–16°C.|Mua sắm|Đã ghé|Đối chiếu transcript
+22.2Đ 21:27 Cà phê Tùng|Quay lại phục thù bánh flan bị hụt tối ngày 1; flan, sữa chua và cà phê đều ngon, không gian ấm cúng. Lưu ý có nhiều khách hút thuốc trong quán.|Cà phê & đồ uống|Đã ghé|Đối chiếu transcript
+22.3S 24:55 Cung đường Bắc Âu (Hàng thông)|Sáng nắng đẹp ghé chụp ảnh (thứ Hai vẫn có một ít khách đến chụp); sau đó ghé ngang một chỗ đẹp khác ở 25:28 nhưng lười chụp. (Sheet 3 ghi mốc 24:47 là đoạn quay túi đồ trước khi đến).|Tham quan & cảnh quan|Đã ghé|Đối chiếu transcript
+22.3S 25:33 Quán cà phê bán bánh flan nổi tiếng ?|Khách xếp hàng khá đông, đi một mình ngồi quầy bar; bánh flan ngon và đặc biệt nhưng giá hơi cao nên thấy chưa đáng lắm, cà phê (latte) rất ngon. Video không nêu rõ tên quán (ASR đoạn 25:35 không rõ).|Cà phê & đồ uống|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.3T 26:48 Quán cơm trưa ngày 3 ?|Check-out homestay rồi đi ăn cơm trưa (tới nơi mới nhận ra từng ăn trước đó); video không nêu tên quán.|Ăn uống|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên
+22.3T 27:15 Tiệm bánh su kem vỏ giòn ?|Mua bánh su kem bơm kem trực tiếp, vỏ rất giòn, rồi mang sang một quán cà phê chưa rõ tên (27:29) ngồi đến gần 14:00 trước khi về home trả xe ra xe về Sài Gòn.|Ăn vặt|Đã ghé|Mốc và hoạt động đối chiếu transcript · chưa rõ tên`.split('\n').map((r,i)=>{let [a,t,...b]=r.split(' '),[n,d,cat,st,verified,vprice,pevidence]=b.join(' ').split('|'),[m,s]=t.split(':').map(Number);let code=a.match(/^(\d+)\.(\d+)(.+)$/);return {i,v:code?+code[1]-1:+a[0]-1,j:code?+code[2]:+a[1],k:code?code[3]:a[2],t,n,d,cat,st,verified,vprice,pevidence,time:m*60+s}})
 const vlogs = [
   {id:ids[0],title:'Đi khám phá', days:4},
   {id:ids[1],title:'Đi thật chậm', days:2},
@@ -288,7 +331,10 @@ const vlogs = [
   {id:ids[15],title:'ha anh', days:5},
   {id:ids[16],title:'a week away', days:0},
   {id:ids[17],title:'carlaisoffline · nhật ký sống', days:0},
-  {id:ids[18],title:'Châu Giang nè!', days:3}
+  {id:ids[18],title:'Châu Giang nè!', days:3},
+  {id:ids[19],title:'Tất Tần Tật', days:4},
+  {id:ids[20],title:'HEOOTV', days:1},
+  {id:ids[21],title:'Bun', days:3}
 ];
 const visitPrices={
  '2:21':['100k/vé gồm nước','Đối chiếu lời kể'],
